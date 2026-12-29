@@ -1,0 +1,11 @@
+# Python / editors
+.venv*/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+
+# Reports, papers and videos are not part of the code
+*.docx
+*.pdf
+*.mp4
